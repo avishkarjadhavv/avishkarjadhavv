@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I’m Avishkar 👋
 
-<!--
-**avishkarjadhavv/avishkarjadhavv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m learning to build with **Python, SQL, and Generative AI**.
 
-Here are some ideas to get you started:
+## 🛠️ Tools I’m working with
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects and learning
+| Repo | What’s inside |
+|---|---|
+| [Marksheet_website](https://github.com/avishkarjadhavv/Marksheet_website) | A marksheet web app in JavaScript |
+| [FastAPI](https://github.com/avishkarjadhavv/FastAPI) | API practice with FastAPI |
+| [GenAI_Tutedude_Course](https://github.com/avishkarjadhavv/GenAI_Tutedude_Course) | Generative AI course notebooks |
+| [SQL](https://github.com/avishkarjadhavv/SQL) | SQL practice |
+
+## 🌱 Right now
+Exploring Generative AI .
+
+## 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/avishkar-jadhav-623a20408/) · [Email](omkaravishkar@gmail.com)
