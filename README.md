@@ -19,4 +19,4 @@ I’m learning to build with **Python, SQL, and Generative AI**.
 Exploring Generative AI .
 
 ## 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/avishkar-jadhav-623a20408/) · [Email](omkaravishkar@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/avishkar-jadhav-623a20408/) · [Email](mailto:omkaravishkar@gmail.com)
